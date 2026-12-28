@@ -39,7 +39,7 @@ spec:
         fsGroup: 65534
       containers:
         - name: lurus-docs
-          image: ghcr.io/hanmahong5-arch/lurus-docs:main-41d7b59
+          image: ghcr.io/hanmahong5-arch/lurus-docs:main-72873f0
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false
